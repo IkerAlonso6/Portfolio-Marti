@@ -1,30 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio - Martina Costa Fonseca</title>
-     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
-
-    <!-- CSS propio -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <!-- Header -->
-    <header class="text-center py-5 bg-light">
-        <h1 id="titulo" class="fw-bold">Martina Costa Fonseca</h1>
-        <p id="subtitulo" class="text-muted">Estudiante de Arquitectura | Diseño y Construcción</p>
-        <p id="domicilio" class="text-muted">Córdoba, Argentina</p>
+    <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">MCF</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir navegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cv">CV</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button id="themeToggle" class="btn theme-toggle" type="button" aria-label="Cambiar tema">
+                            <i class="bi bi-moon-stars"></i>
+                            <span>Modo oscuro</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero-section">
+        <div class="container text-center hero-content">
+            <p class="hero-kicker">Portfolio de arquitectura</p>
+            <h1 id="titulo" class="fw-bold">Martina Costa Fonseca</h1>
+            <p id="subtitulo">Estudiante de Arquitectura | Diseno y Construccion</p>
+            <p id="domicilio">Cordoba, Argentina</p>
+            <div class="hero-actions d-flex flex-wrap justify-content-center gap-3">
+                <a href="#proyectos" class="btn btn-primary px-4">Ver proyectos</a>
+                <a href="Media/Cv/Curriculum Vitae Costa Fonseca Martina .pdf" class="btn btn-outline-primary px-4" target="_blank">Descargar CV</a>
+            </div>
+        </div>
     </header>
 
     <!-- Sobre mí -->
-    <section id="sobre-mi" class="container my-5">
+    <section id="sobre-mi" class="container section-block">
         <h2 class="text-center mb-4">Sobre mí</h2>
-        <p class="text-center mx-auto" style="max-width:700px;">
+        <p class="text-center mx-auto about-copy">
             Soy estudiante avanzada de Arquitectura, apasionada por el diseño racional y la creación de espacios que conectan estructura, función y experiencia. 
             Mis proyectos exploran la relación entre lo natural y lo construido, con una mirada sensible hacia el paisaje, la materialidad y la vida cotidiana. 
             Me interesa integrar lo técnico con lo conceptual, buscando siempre respuestas claras, eficientes y con identidad.
@@ -32,10 +58,10 @@
     </section>
 
     <!-- Proyectos -->
-    <section id="proyectos" class="bg-light py-5">
+    <section id="proyectos" class="py-5 section-block">
         <div class="container">
             <h2 class="text-center mb-4">Proyectos</h2>
-            <div id="proyecto1">
+            <div id="proyecto1" class="project-block">
                 <h3 class="titulos-proyectos">Escuela EITA — Córdoba</h3>
                 <h4 class="año">2025</h4>
                 <p>El proyecto propone una escuela con una estereoestructura  metálica expuesta, donde la misma genera el espacio y define la experiencia. Los tubos verticales funcionan como patios internos que articulan luz, ventilación y encuentro, liberando las fachadas y favoreciendo la transparencia visual. Implantada sobre la calle Núñez, la escuela actúa como transición urbana entre lo construido y lo natural, integrando educación, paisaje y comunidad en un mismo sistema abierto y dinámico.</p>
@@ -51,7 +77,7 @@
                 </div>
                 </div>
             </div>
-            <div id="proyecto2">
+            <div id="proyecto2" class="project-block">
                 <h3 class="titulos-proyectos">Desarrollo Urbano Almafuerte</h3>
                 <h4 class="año">2025</h4>
                 <p>El proyecto plantea un nuevo tejido urbano en torno a macromanzanas residenciales que densifican y estructuran el área. Un parque central articula las distintas actividades, preservando la masa verde y funcionando como pulmón ambiental. Hacia el borde oeste, viviendas productivas y equipamientos comunitarios generan una transición de escala, mientras que los bulevares principales conectan con la ruta y el perilago, activando la centralidad comercial y recreativa. La propuesta integra vivienda, trabajo y espacio público en un sistema equilibrado y sustentable.</p>
@@ -67,7 +93,7 @@
                 </div>
                 </div>
             </div>
-            <div id="proyecto3">
+            <div id="proyecto3" class="project-block">
                 <h3 class="titulos-proyectos">Paisaje Almafuerte — Matriz Hídrica</h3>
                 <h4 class="año">2025</h4>
                 <p>El proyecto parte del agua como estructura territorial y elemento identitario de Almafuerte.
@@ -86,7 +112,7 @@
                 </div>
                 </div>
             </div>
-            <div id="proyecto4">
+            <div id="proyecto4" class="project-block">
                 <h3 class="titulos-proyectos">Torres Alta Córdoba</h3>
                 <h4 class="año">2024</h4>
                 <p>El proyecto propone dos torres de 12 y 9 pisos que se integran al paisaje urbano de Alta Córdoba, ofreciendo vistas panorámicas y máxima iluminación natural. En planta baja, locales comerciales de doble altura activan la calle y conectan con la vida barrial. Las viviendas, flexibles y funcionales, se complementan con cocheras subterráneas y espacios comunes de calidad como SUM y oficinas. Una piel metálica blanca envuelta en jardines verticales define la imagen del edificio, generando un frente dinámico y sustentable que evoluciona con el paso del tiempo.</p>
@@ -106,16 +132,40 @@
     </section>
 
     <!-- CV -->
-    <section id="cv" class="text-center py-5">
+    <section id="cv" class="text-center section-block">
         <h2 class="mb-3">Descargar CV</h2>
-        <a href="Media/Cv/Curriculum Vitae Costa Fonseca Martina .pdf" class="btn btn-dark px-4 py-2" target="_blank">Ver CV</a>
+        <a href="Media/Cv/Curriculum Vitae Costa Fonseca Martina .pdf" class="btn btn-primary px-4 py-2" target="_blank">Ver CV</a>
     </section>
 
     <!-- Contacto -->
-    <footer class="bg-dark text-white text-center py-4">
-        <p>Contacto: <a href="mailto:martucf1@gmail.com" class="text-white">martucf1@gmail.com</a></p>
-        <p>Telefono: <a href="tel:3516061911" class="text-white">3516061911</a></p>
-        <p><a href="https://www.linkedin.com/in/martina-costa-fonseca-68a9b938b/" class="text-white" target="_blank">LinkedIn</a></p>
+    <footer id="contacto" class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3 class="footer-title">Martina Costa Fonseca</h3>
+                <p class="footer-text">Arquitectura, diseno y construccion con foco en espacios funcionales, sensibles y sostenibles.</p>
+            </div>
+            <div>
+                <h4 class="footer-subtitle">Recursos</h4>
+                <ul class="footer-links">
+                    <li><a href="#sobre-mi">Sobre mi</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="Media/Cv/Curriculum Vitae Costa Fonseca Martina .pdf" target="_blank">Curriculum</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-subtitle">Contacto</h4>
+                <ul class="footer-links">
+                    <li><a href="mailto:martucf1@gmail.com"><i class="bi bi-envelope"></i> martucf1@gmail.com</a></li>
+                    <li><a href="tel:3516061911"><i class="bi bi-telephone"></i> 3516061911</a></li>
+                </ul>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/martina-costa-fonseca-68a9b938b/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="mailto:martucf1@gmail.com" aria-label="Email"><i class="bi bi-envelope-at"></i></a>
+                    <a href="tel:3516061911" aria-label="Telefono"><i class="bi bi-telephone-forward"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="footer-copy">© 2026 Portfolio Martina Costa Fonseca</p>
     </footer>
     <!-- Modal para ampliar imágenes -->
 <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
@@ -130,7 +180,6 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 <script>
-  // Selecciona todas las imágenes dentro de #proyectos
   const images = document.querySelectorAll('#proyectos img');
   const modalImage = document.getElementById('modalImage');
   const modal = new bootstrap.Modal(document.getElementById('imageModal'));
@@ -140,6 +189,25 @@
       modalImage.src = img.src;
       modal.show();
     });
+  });
+
+  const themeToggle = document.getElementById('themeToggle');
+  const themeText = themeToggle.querySelector('span');
+  const themeIcon = themeToggle.querySelector('i');
+  const savedTheme = localStorage.getItem('theme') || 'light';
+
+  const applyTheme = (theme) => {
+    document.body.setAttribute('data-theme', theme);
+    themeText.textContent = theme === 'dark' ? 'Modo claro' : 'Modo oscuro';
+    themeIcon.className = theme === 'dark' ? 'bi bi-sun' : 'bi bi-moon-stars';
+  };
+
+  applyTheme(savedTheme);
+
+  themeToggle.addEventListener('click', () => {
+    const nextTheme = document.body.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    localStorage.setItem('theme', nextTheme);
+    applyTheme(nextTheme);
   });
 </script>
 </body>
